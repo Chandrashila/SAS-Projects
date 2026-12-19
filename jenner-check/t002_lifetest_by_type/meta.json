@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lifetest_by_type",
+  "source_file": "Reduce Employee Attrition Rate using Survival Analysis/FinalProject.sas",
+  "source_blob_sha": "14f5b88e5b6f03025729ff60fc0e1a326ecd7569",
+  "source_commit": "b4ce6f3766376354c0550724c5616e64af061e79",
+  "notes": "Four PROC LIFETEST life-table runs, one per exit type, stratified by stock options (lines 130-162). Environment edits only: 60 rows of the repo CSV inlined as datalines, libname final pointed at the working directory, and a closing semicolon added to the unterminated star-comments so they no longer swallow the statement after them; PROC and DATA logic as written."
+}
