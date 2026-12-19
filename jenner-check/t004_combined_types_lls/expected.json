@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-19T14:10:36.435901Z",
+  "_captured_run_id": "r_f4893e5deae243fbaa6baad6df34133d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set FINAL.FERMA has 60 observations and 78 variables.",
+    "NOTE: PROCEDURE LIFETEST used",
+    "NOTE: The data set FINAL.COMBINE has 240 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

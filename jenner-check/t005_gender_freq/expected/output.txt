@@ -1,0 +1,228 @@
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     1
+
+                                                 The DATASETS Procedure
+
+                         Data Set Name        FINAL.FERMA            Observations          60
+                         Member Type          DATA                   Variables             79
+                         Engine               PARQUET                Indexes               0
+                         Created              12/19/2026 14:10:18    Observation Length    856
+                         Last Modified        12/19/2026 14:10:18    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                         Data Set Page Size  65536
+                                         Max Obs per Page    76
+                                         Filename            ././ferma.parquet
+                                         Release Created     1.5.144
+                                         Host Created        LINUX
+                                         Inode Number        16548029
+                                         Access Permission   rw-r--r--
+                                         File Size (bytes)   56684
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                    Type    Len
+
+                                      2    ,                           Num       8
+                                      4    Age                         Num       8
+                                     40    bonus_1                     Char      8
+                                     41    bonus_2                     Char      8
+                                     42    bonus_3                     Char      8
+                                     43    bonus_4                     Char      8
+                                     44    bonus_5                     Char      8
+                                     45    bonus_6                     Char      8
+                                     46    bonus_7                     Char      8
+                                     47    bonus_8                     Char      8
+                                     48    bonus_9                     Char      8
+                                     49    bonus_10                    Char      8
+                                     50    bonus_11                    Char      8
+                                     51    bonus_12                    Char      8
+                                     52    bonus_13                    Char      8
+                                     53    bonus_14                    Char      8
+                                     54    bonus_15                    Char      8
+                                     55    bonus_16                    Char      8
+                                     56    bonus_17                    Char      8
+                                     57    bonus_18                    Char      8
+                                     58    bonus_19                    Char      8
+                                     59    bonus_20                    Char      8
+                                     60    bonus_21                    Char      8
+                                     61    bonus_22                    Char      8
+                                     62    bonus_23                    Char      8
+                                     63    bonus_24                    Char      8
+                                     64    bonus_25                    Char      8
+                                     65    bonus_26                    Char      8
+                                     66    bonus_27                    Char      8
+                                     67    bonus_28                    Char      8
+                                     68    bonus_29                    Char      8
+                                     69    bonus_30                    Char      8
+                                     70    bonus_31                    Char      8
+                                     71    bonus_32                    Char      8
+                                     72    bonus_33                    Char      8
+                                     73    bonus_34                    Char      8
+                                     74    bonus_35                    Char      8
+                                     75    bonus_36                    Char      8
+                                     76    bonus_37                    Char      8
+                                     77    bonus_38                    Char      8
+                                     78    bonus_39                    Char      8
+                                     79    bonus_40                    Char      8
+                                      7    BusinessTravel              Char     30
+                                      8    DailyRate                   Num       8
+                                      9    Department                  Char     30
+                                     10    DistanceFromHome            Num       8
+                                     11    Education                   Num       8
+                                     12    EducationField              Char     30
+                                     13    EmployeeCount               Num       8
+                                     14    EmployeeNumber              Num       8
+                                     15    EnvironmentSatisfaction     Num       8
+                                     16    Gender                      Char     30
+                                     17    HourlyRate                  Num       8
+                                     18    JobInvolvement              Num       8
+                                     19    JobLevel                    Num       8
+                                     20    JobRole                     Char     30
+                                     21    JobSatisfaction             Num       8
+                                     22    MaritalStatus               Char     30
+                                     23    MonthlyIncome               Num       8
+                                     24    MonthlyRate                 Num       8
+                                     25    NumCompaniesWorked          Num       8
+                                     26    Over18                      Char     30
+                                     27    OverTime                    Char     30
+                                     28    PercentSalaryHike           Num       8
+                                     29    PerformanceRating           Num       8
+                                     30    RelationshipSatisfaction    Num       8
+                                     31    StandardHours               Num       8
+                                     32    StockOptionLevel            Num       8
+                                     33    TotalWorkingYears           Num       8
+                                     34    TrainingTimesLastYear       Num       8
+                                      5    Turnover                    Char     30
+                                      1    Turnover_Type               Char     30
+                                      6    Type                        Num       8
+                                     35    WorkLifeBalance             Num       8
+                                      3    X                           Num       8
+                                     36    YearsAtCompany              Num       8
+                                     37    YearsInCurrentRole          Num       8
+                                     38    YearsSinceLastPromotion     Num       8
+                                     39    YearsWithCurrManager        Num       8
+
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                               Type    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                  1           8       25.00             8        25.00
+                                  2           8       25.00            16        50.00
+                                  3           8       25.00            24        75.00
+                                  4           8       25.00            32       100.00
+
+                                                    Chi-Square Test
+                                                 for Equal Proportions
+
+                                      Chi-Square                           0.0000
+                                      DF                                        3
+                                      Pr > ChiSq                           1.0000
+
+                                                    Sample Size = 32
+
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     3
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     4
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     5
+
+                                                  The MEANS Procedure
+
+                                        Variable                     N    N Miss
+                                        ----------------------------------------
+                                        Age                         60         0
+                                        Type                        60         0
+                                        DailyRate                   60         0
+                                        DistanceFromHome            60         0
+                                        Education                   60         0
+                                        EnvironmentSatisfaction     60         0
+                                        HourlyRate                  60         0
+                                        JobInvolvement              60         0
+                                        JobLevel                    60         0
+                                        JobSatisfaction             60         0
+                                        MonthlyIncome               60         0
+                                        MonthlyRate                 60         0
+                                        NumCompaniesWorked          60         0
+                                        PercentSalaryHike           60         0
+                                        PerformanceRating           60         0
+                                        RelationshipSatisfaction    60         0
+                                        StandardHours               60         0
+                                        StockOptionLevel            60         0
+                                        TotalWorkingYears           60         0
+                                        TrainingTimesLastYear       60         0
+                                        WorkLifeBalance             60         0
+                                        YearsAtCompany              60         0
+                                        YearsInCurrentRole          60         0
+                                        YearsSinceLastPromotion     60         0
+                                        YearsWithCurrManager        60         0
+                                        ----------------------------------------
+
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     6
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:10 Saturday, December 19, 2026     7
+
+   N_obs
+--------
+      15
+                                          Freq Plot of Gender vs Turnover_type   14:10 Saturday, December 19, 2026     8
+
+                                                   The FREQ Procedure
+
+                                            Table of Gender by Turnover_Type
+
+                                 Gender     Turnover_Type
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |Involunt|Job Term|Retireme|Voluntar|  Total
+                                          |ary Resi|ination |nt      |y Resign|
+                                          |gnation |        |        |ation   |
+                                 ---------+--------+--------+--------+--------+
+                                 Female   |      1 |      2 |      2 |      2 |      7
+                                          |   3.13 |   6.25 |   6.25 |   6.25 |  21.88
+                                          |  14.29 |  28.57 |  28.57 |  28.57 |
+                                          |  12.50 |  25.00 |  25.00 |  25.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Male     |      7 |      6 |      6 |      6 |     25
+                                          |  21.88 |  18.75 |  18.75 |  18.75 |  78.13
+                                          |  28.00 |  24.00 |  24.00 |  24.00 |
+                                          |  87.50 |  75.00 |  75.00 |  75.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           8        8        8        8       32
+                                             25.00    25.00    25.00    25.00   100.00
+
+                                    Statistics for Table of Gender by Turnover_Type
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      0.5486    0.9081
+                                 Likelihood Ratio Chi-Square    3      0.6002    0.8964
+                                 Mantel-Haenszel Chi-Square     1      0.3189    0.5723
+                                 Phi Coefficient                       0.1309
+                                 Contingency Coefficient               0.1298
+                                 Cramer's V                            0.1309
+
+            WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 32
+

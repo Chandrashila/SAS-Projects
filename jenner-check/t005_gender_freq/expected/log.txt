@@ -1,0 +1,248 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          /* the dataset has a column with a blank header, named ','n */
+4          options validvarname=any;
+NOTE: Option VALIDVARNAME changed to ANY.
+5
+6          libname final '.';
+NOTE: Libref FINAL was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_9b81e6ea71704450a8d3b328b07234e3
+7
+8          data final.Ferma;
+9            infile datalines dsd truncover;
+10           input ','n X Age Turnover :$30. Type BusinessTravel :$30. DailyRate Department :$30. DistanceFromHome Education EducationField :$30. EmployeeCount EmployeeNumber EnvironmentSatisfaction Gender :$30. HourlyRate JobInvolvement JobLevel JobRole :$30. JobSatisfaction MaritalStatus :$30. MonthlyIncome MonthlyRate NumCompaniesWorked Over18 :$30. OverTime :$30. PercentSalaryHike PerformanceRating RelationshipSatisfaction StandardHours StockOptionLevel TotalWorkingYears TrainingTimesLastYear WorkLifeBalance YearsAtCompany YearsInCurrentRole YearsSinceLastPromotion YearsWithCurrManager bonus_1 :$8. bonus_2 :$8. bonus_3 :$8. bonus_4 :$8. bonus_5 :$8. bonus_6 :$8. bonus_7 :$8. bonus_8 :$8. bonus_9 :$8. bonus_10 :$8. bonus_11 :$8. bonus_12 :$8. bonus_13 :$8. bonus_14 :$8. bonus_15 :$8. bonus_16 :$8. bonus_17 :$8. bonus_18 :$8. bonus_19 :$8. bonus_20 :$8. bonus_21 :$8. bonus_22 :$8. bonus_23 :$8. bonus_24 :$8. bonus_25 :$8. bonus_26 :$8. bonus_27 :$8. bonus_28 :$8. bonus_29 :$8. bonus_30 :$8. bonus_31 :$8. bonus_32 :$8. bonus_33 :$8. bonus_34 :$8. bonus_35 :$8. bonus_36 :$8. bonus_37 :$8. bonus_38 :$8. bonus_39 :$8. bonus_40 :$8.;
+11         datalines;
+72         ;
+73         run;
+
+NOTE: The data set FINAL.FERMA has 60 observations and 78 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+74
+75         *Data Preprocessing;
+76         *Creating new column "Turnover_Type" using turnover='Yes' and type;
+77
+78         data final.Ferma;
+79         length Turnover_Type $30.;
+80         set final.Ferma;
+81
+82
+83         if turnover='Yes' and type=1 then Turnover_Type="Retirement";
+84         else if turnover='Yes' and type=2 then Turnover_Type="Voluntary Resignation";
+85         else if turnover='Yes' and type=3 then Turnover_Type="Involuntary Resignation";
+86         else if turnover='Yes' and type=4 then Turnover_Type="Job Termination";
+87         else Turnover_Type="No turnover";
+88         run;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 79 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+89
+90         *Value counts of Turnover_Type to see which categories contribute towards the turnover;
+91
+92         proc datasets library=final memtype=data;
+93         contents data=Ferma;
+94         run;
+95         proc freq data=final.Ferma;
+NOTE: 
+                       Directory
+
+       Libref             FINAL
+       Engine             PARQUET
+       Physical Name      ./.
+       Filename           ./.
+
+       #    Name                             Member Type  File Size  Last Modified
+       --------------------------------------------------------------------------------
+       1    FERMA                            DATA              56KB  12/19/2026 14:10:18
+
+NOTE: PROCEDURE DATASETS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+96         where Turnover_Type <> 'No turnover';
+97         tables type /chisq;
+98         run;
+NOTE: There were 32 observations read from the data set FINAL.FERMA.
+      WHERE Turnover_Type not = 'No turnover';
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+99         * Value counts of Over18 and EmployeeCount;
+100        proc sql;
+101        	select count(*) as N_obs
+102        	from final.Ferma
+103        	where Over18 not in ('Y');
+104        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+105
+106        proc sql;
+107        	select count(*) as N_obs
+108        	from final.Ferma
+109        	where EmployeeCount not in (1);
+110        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+111
+112        *Dropping the ID varaiable and variables with a single value;
+113
+114        DATA final.Ferma(DROP=','n X Over18 EmployeeCount EmployeeNumber);
+115        SET final.Ferma;
+116        RUN;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 74 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+117
+118
+119        *Detecting the Missing Values;
+120        *Detecting missing values in numeric variables;
+121
+122        proc means data = final.Ferma n nmiss;
+123        var _numeric_;
+124        run;
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+125
+126
+127        *Detecting if there are any missing values in each observation;
+128        data final.Ferma;
+129          set final.Ferma;
+130          miss_n = cmiss(of Age -- bonus_40);
+131        run;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 75 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+132
+133        *Counting the number of missing values;
+134        proc sql;
+135        	select count(*) as N_obs
+136        	from final.Ferma
+137        	where miss_n not in (0);
+138        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+139
+140        *Counting the no. of NA values in bonus_1;
+141        proc sql;
+142        	select count(*) as N_obs
+143        	from final.Ferma
+144        	where bonus_1 like ('NA');
+145        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+146
+147
+148        *Replace the NA's in bonus columns to 0;
+149
+150        data final.Ferma;
+151        set final.Ferma;
+152        array bns _character_;
+153        do _n_=1 to dim(bns);
+154        if bns(_n_)="NA" then bns(_n_)="0";
+155        end;
+156        run;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 75 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+157
+158        DATA final.Ferma(DROP=miss_n);
+159        SET final.Ferma;
+160
+161        *creating new columns with grouping the values to enable data exploration and further analysis;
+162
+163        data final.Ferma;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 74 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+164        set final.Ferma;
+165        If EnvironmentSatisfaction>=3 then Env_Satisfied='Yes'; else Env_Satisfied='No';
+166        If StockOptionLevel>0 then stocks='Yes'; else stocks='No';
+167        If JobSatisfaction>=3 then Satisfied='Yes'; else Satisfied='No';
+168        If JobInvolvement>=3 then Involvement='Yes'; else Involvement='No';
+169        If Education=3 or Education=4 or Education=5 then HigherEducation='Yes'; else HigherEducation='No';
+170        run;
+
+NOTE: There were 60 observations read from the data set FINAL.FERMA.
+NOTE: The data set FINAL.FERMA has 60 observations and 79 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+171
+172
+173        *Gender Plot and Freq Plot ;
+174
+175        proc sgplot data=final.Ferma;
+176        vbar Turnover_Type /group=Gender;
+177        title 'Gender  Vs Turnover_types';
+178        where Turnover_Type <> 'No turnover';
+179        run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.15 seconds
+      
+
+180        proc freq DATA=final.Ferma;
+181        tables Gender*Turnover_Type/ CHISQ plots=freqplot;
+182        title ' Freq Plot of Gender vs Turnover_type';
+183        where Turnover_Type <> 'No turnover';
+184        run;
+NOTE: There were 32 observations read from the data set FINAL.FERMA.
+      WHERE Turnover_Type not = 'No turnover';
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+185

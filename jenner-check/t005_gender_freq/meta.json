@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_gender_freq",
+  "source_file": "Reduce Employee Attrition Rate using Survival Analysis/FinalProject.sas",
+  "source_blob_sha": "14f5b88e5b6f03025729ff60fc0e1a326ecd7569",
+  "source_commit": "b4ce6f3766376354c0550724c5616e64af061e79",
+  "notes": "Gender x Turnover_Type PROC FREQ with CHISQ (lines 213-224). Environment edits only: 60 rows of the repo CSV inlined as datalines, libname final pointed at the working directory, and a closing semicolon added to the unterminated star-comments so they no longer swallow the statement after them; PROC and DATA logic as written."
+}

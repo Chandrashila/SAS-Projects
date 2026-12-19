@@ -1,0 +1,721 @@
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     1
+
+                                                 The DATASETS Procedure
+
+                         Data Set Name        FINAL.FERMA            Observations          60
+                         Member Type          DATA                   Variables             79
+                         Engine               PARQUET                Indexes               0
+                         Created              12/19/2026 14:09:58    Observation Length    856
+                         Last Modified        12/19/2026 14:09:58    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                         Data Set Page Size  65536
+                                         Max Obs per Page    76
+                                         Filename            ././ferma.parquet
+                                         Release Created     1.5.144
+                                         Host Created        LINUX
+                                         Inode Number        16548029
+                                         Access Permission   rw-r--r--
+                                         File Size (bytes)   56684
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                    Type    Len
+
+                                      2    ,                           Num       8
+                                      4    Age                         Num       8
+                                     40    bonus_1                     Char      8
+                                     41    bonus_2                     Char      8
+                                     42    bonus_3                     Char      8
+                                     43    bonus_4                     Char      8
+                                     44    bonus_5                     Char      8
+                                     45    bonus_6                     Char      8
+                                     46    bonus_7                     Char      8
+                                     47    bonus_8                     Char      8
+                                     48    bonus_9                     Char      8
+                                     49    bonus_10                    Char      8
+                                     50    bonus_11                    Char      8
+                                     51    bonus_12                    Char      8
+                                     52    bonus_13                    Char      8
+                                     53    bonus_14                    Char      8
+                                     54    bonus_15                    Char      8
+                                     55    bonus_16                    Char      8
+                                     56    bonus_17                    Char      8
+                                     57    bonus_18                    Char      8
+                                     58    bonus_19                    Char      8
+                                     59    bonus_20                    Char      8
+                                     60    bonus_21                    Char      8
+                                     61    bonus_22                    Char      8
+                                     62    bonus_23                    Char      8
+                                     63    bonus_24                    Char      8
+                                     64    bonus_25                    Char      8
+                                     65    bonus_26                    Char      8
+                                     66    bonus_27                    Char      8
+                                     67    bonus_28                    Char      8
+                                     68    bonus_29                    Char      8
+                                     69    bonus_30                    Char      8
+                                     70    bonus_31                    Char      8
+                                     71    bonus_32                    Char      8
+                                     72    bonus_33                    Char      8
+                                     73    bonus_34                    Char      8
+                                     74    bonus_35                    Char      8
+                                     75    bonus_36                    Char      8
+                                     76    bonus_37                    Char      8
+                                     77    bonus_38                    Char      8
+                                     78    bonus_39                    Char      8
+                                     79    bonus_40                    Char      8
+                                      7    BusinessTravel              Char     30
+                                      8    DailyRate                   Num       8
+                                      9    Department                  Char     30
+                                     10    DistanceFromHome            Num       8
+                                     11    Education                   Num       8
+                                     12    EducationField              Char     30
+                                     13    EmployeeCount               Num       8
+                                     14    EmployeeNumber              Num       8
+                                     15    EnvironmentSatisfaction     Num       8
+                                     16    Gender                      Char     30
+                                     17    HourlyRate                  Num       8
+                                     18    JobInvolvement              Num       8
+                                     19    JobLevel                    Num       8
+                                     20    JobRole                     Char     30
+                                     21    JobSatisfaction             Num       8
+                                     22    MaritalStatus               Char     30
+                                     23    MonthlyIncome               Num       8
+                                     24    MonthlyRate                 Num       8
+                                     25    NumCompaniesWorked          Num       8
+                                     26    Over18                      Char     30
+                                     27    OverTime                    Char     30
+                                     28    PercentSalaryHike           Num       8
+                                     29    PerformanceRating           Num       8
+                                     30    RelationshipSatisfaction    Num       8
+                                     31    StandardHours               Num       8
+                                     32    StockOptionLevel            Num       8
+                                     33    TotalWorkingYears           Num       8
+                                     34    TrainingTimesLastYear       Num       8
+                                      5    Turnover                    Char     30
+                                      1    Turnover_Type               Char     30
+                                      6    Type                        Num       8
+                                     35    WorkLifeBalance             Num       8
+                                      3    X                           Num       8
+                                     36    YearsAtCompany              Num       8
+                                     37    YearsInCurrentRole          Num       8
+                                     38    YearsSinceLastPromotion     Num       8
+                                     39    YearsWithCurrManager        Num       8
+
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                Cumulative    Cumulative
+                               Type    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                  1           8       25.00             8        25.00
+                                  2           8       25.00            16        50.00
+                                  3           8       25.00            24        75.00
+                                  4           8       25.00            32       100.00
+
+                                                    Chi-Square Test
+                                                 for Equal Proportions
+
+                                      Chi-Square                           0.0000
+                                      DF                                        3
+                                      Pr > ChiSq                           1.0000
+
+                                                    Sample Size = 32
+
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     3
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     4
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     5
+
+                                                  The MEANS Procedure
+
+                                        Variable                     N    N Miss
+                                        ----------------------------------------
+                                        Age                         60         0
+                                        Type                        60         0
+                                        DailyRate                   60         0
+                                        DistanceFromHome            60         0
+                                        Education                   60         0
+                                        EnvironmentSatisfaction     60         0
+                                        HourlyRate                  60         0
+                                        JobInvolvement              60         0
+                                        JobLevel                    60         0
+                                        JobSatisfaction             60         0
+                                        MonthlyIncome               60         0
+                                        MonthlyRate                 60         0
+                                        NumCompaniesWorked          60         0
+                                        PercentSalaryHike           60         0
+                                        PerformanceRating           60         0
+                                        RelationshipSatisfaction    60         0
+                                        StandardHours               60         0
+                                        StockOptionLevel            60         0
+                                        TotalWorkingYears           60         0
+                                        TrainingTimesLastYear       60         0
+                                        WorkLifeBalance             60         0
+                                        YearsAtCompany              60         0
+                                        YearsInCurrentRole          60         0
+                                        YearsSinceLastPromotion     60         0
+                                        YearsWithCurrManager        60         0
+                                        ----------------------------------------
+
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     6
+
+   N_obs
+--------
+       0
+                                                   The Jenner System             14:09 Saturday, December 19, 2026     7
+
+   N_obs
+--------
+      15
+                                      Survival curves of stock vs Retirement type                                      8
+                                                                                 14:09 Saturday, December 19, 2026
+
+                                                 The LIFETEST Procedure
+
+
+                                                 Stratum 1: stocks = No
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         1        18       26.0       0.0385       0.0377    1.0000         0         0         .
+              5 10         1        10       11.0       0.0909       0.0867    0.9615    0.0385    0.0377         .
+             10 15         0         3        3.5            0            0    0.8741    0.1259    0.0901         .
+             15 20         0         0        2.0            0            0    0.8741    0.1259    0.0901         .
+             20 25         0         1        1.5            0            0    0.8741    0.1259    0.0901         .
+             25 30         0         1        0.5            0            0    0.8741    0.1259    0.0901         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0077   0.00754  0.007843  0.007842
+                                           5 10    0.0175    0.0167  0.019048  0.019026
+                                          10 15    0.0000         0         0         0
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+
+                                                Stratum 2: stocks = Yes
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         1         9       20.5       0.0488       0.0476    1.0000         0         0         .
+              5 10         3         5       12.5       0.2400       0.1208    0.9512    0.0488    0.0476         .
+             10 15         1         4        5.0       0.2000       0.1789    0.7229    0.2771    0.1205         .
+             15 20         0         0        2.0            0            0    0.5783    0.4217    0.1613         .
+             20 25         0         1        1.5            0            0    0.5783    0.4217    0.1613         .
+             25 30         0         0        1.0            0            0    0.5783    0.4217    0.1613         .
+             30 35         0         0        1.0            0            0    0.5783    0.4217    0.1613         .
+             35 40         0         0        1.0            0            0    0.5783    0.4217    0.1613         .
+             40  .         1         0        1.0       1.0000            0    0.5783    0.4217    0.1613         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+                                                         30 35         .
+                                                         35 40         .
+                                                         40  .         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0098   0.00952      0.01  0.009997
+                                           5 10    0.0457    0.0231  0.054545  0.031198
+                                          10 15    0.0289    0.0263  0.044444  0.044169
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+                                          30 35    0.0000         0         0         0
+                                          35 40    0.0000         0         0         0
+                                          40  .         .         .         .         .
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  stocks       Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  No              35         2        33             94.29
+                                  2  Yes             25         6        19             76.00
+                              Total                  60         8        52             86.67
+
+                                                    Rank Statistics       
+
+                                              stocks    Log-Rank  Wilcoxon
+                                              --------  --------  --------
+                                              No         -1.6251  -48.0000
+                                              Yes         1.6251   48.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     stocks          No       Yes
+                                     --------  --------  --------
+                                     No          1.6690   -1.6690
+                                     Yes        -1.6690    1.6690
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     stocks            No         Yes
+                                     --------  ----------  ----------
+                                     No         1456.1111  -1456.1111
+                                     Yes       -1456.1111   1456.1111
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       1.5823         1           0.2084
+                                    Wilcoxon       1.5823         1           0.2084
+                                    -2Log(LR)      2.4004         1           0.1213
+
+                                 Survival curves of stock vs Voluntary Resignation type                                9
+                                                                                 14:09 Saturday, December 19, 2026
+
+                                                 The LIFETEST Procedure
+
+
+                                                 Stratum 1: stocks = No
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         5        14       28.0       0.1786       0.0724    1.0000         0         0   21.0725
+              5 10         1        10       11.0       0.0909       0.0867    0.8214    0.1786    0.0724   17.6667
+             10 15         1         2        4.0       0.2500       0.2165    0.7468    0.2532    0.0969   13.3333
+             15 20         0         0        2.0            0            0    0.5601    0.4399    0.1773         .
+             20 25         1         0        2.0       0.5000       0.3536    0.5601    0.4399    0.1773         .
+             25 30         0         1        0.5            0            0    0.2800    0.7200    0.2169         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5    1.6871
+                                                          5 10    2.2111
+                                                         10 15    3.3333
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0357    0.0145  0.039216  0.017453
+                                           5 10    0.0149    0.0143  0.019048  0.019026
+                                          10 15    0.0373    0.0327  0.057143  0.056557
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0560    0.0434  0.133333  0.125708
+                                          25 30    0.0000         0         0         0
+
+                                                Stratum 2: stocks = Yes
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         0        10       20.0            0            0    1.0000         0         0         .
+              5 10         0         8       11.0            0            0    1.0000         0         0         .
+             10 15         0         5        4.5            0            0    1.0000         0         0         .
+             15 20         0         0        2.0            0            0    1.0000         0         0         .
+             20 25         0         1        1.5            0            0    1.0000         0         0         .
+             25 30         0         0        1.0            0            0    1.0000         0         0         .
+             30 35         0         0        1.0            0            0    1.0000         0         0         .
+             35 40         0         0        1.0            0            0    1.0000         0         0         .
+             40  .         0         1        0.5            0            0    1.0000         0         0         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+                                                         30 35         .
+                                                         35 40         .
+                                                         40  .         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0000         0         0         0
+                                           5 10    0.0000         0         0         0
+                                          10 15    0.0000         0         0         0
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+                                          30 35    0.0000         0         0         0
+                                          35 40    0.0000         0         0         0
+                                          40  .         .         .         .         .
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  stocks       Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  No              35         8        27             77.14
+                                  2  Yes             25         0        25            100.00
+                              Total                  60         8        52             86.67
+
+                                                    Rank Statistics       
+
+                                             stocks    Log-Rank   Wilcoxon
+                                             --------  --------  ---------
+                                             No          3.6884   115.0000
+                                             Yes        -3.6884  -115.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     stocks          No       Yes
+                                     --------  --------  --------
+                                     No          1.9503   -1.9503
+                                     Yes        -1.9503    1.9503
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     stocks            No         Yes
+                                     --------  ----------  ----------
+                                     No         2616.1111  -2616.1111
+                                     Yes       -2616.1111   2616.1111
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       6.9753         1           0.0083
+                                    Wilcoxon       5.0552         1           0.0246
+                                    -2Log(LR)     10.5085         1           0.0012
+
+                                Survival curves of stock vs Involuntary Resignation type                              10
+                                                                                 14:09 Saturday, December 19, 2026
+
+                                                 The LIFETEST Procedure
+
+
+                                                 Stratum 1: stocks = No
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         2        17       26.5       0.0755       0.0513    1.0000         0         0         .
+              5 10         3         8       12.0       0.2500       0.1250    0.9245    0.0755    0.0513         .
+             10 15         0         3        3.5            0            0    0.6934    0.3066    0.1218         .
+             15 20         0         0        2.0            0            0    0.6934    0.3066    0.1218         .
+             20 25         0         1        1.5            0            0    0.6934    0.3066    0.1218         .
+             25 30         0         1        0.5            0            0    0.6934    0.3066    0.1218         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0151    0.0103  0.015686  0.011083
+                                           5 10    0.0462    0.0233  0.057143  0.032653
+                                          10 15    0.0000         0         0         0
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+
+                                                Stratum 2: stocks = Yes
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         3         7       21.5       0.1395       0.0747    1.0000         0         0         .
+              5 10         0         8       11.0            0            0    0.8605    0.1395    0.0747         .
+             10 15         0         5        4.5            0            0    0.8605    0.1395    0.0747         .
+             15 20         0         0        2.0            0            0    0.8605    0.1395    0.0747         .
+             20 25         0         1        1.5            0            0    0.8605    0.1395    0.0747         .
+             25 30         0         0        1.0            0            0    0.8605    0.1395    0.0747         .
+             30 35         0         0        1.0            0            0    0.8605    0.1395    0.0747         .
+             35 40         0         0        1.0            0            0    0.8605    0.1395    0.0747         .
+             40  .         0         1        0.5            0            0    0.8605    0.1395    0.0747         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+                                                         30 35         .
+                                                         35 40         .
+                                                         40  .         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0279    0.0149      0.03  0.017272
+                                           5 10    0.0000         0         0         0
+                                          10 15    0.0000         0         0         0
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+                                          30 35    0.0000         0         0         0
+                                          35 40    0.0000         0         0         0
+                                          40  .         .         .         .         .
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  stocks       Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  No              35         5        30             85.71
+                                  2  Yes             25         3        22             88.00
+                              Total                  60         8        52             86.67
+
+                                                    Rank Statistics       
+
+                                              stocks    Log-Rank  Wilcoxon
+                                              --------  --------  --------
+                                              No          0.5499  -19.0000
+                                              Yes        -0.5499   19.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     stocks          No       Yes
+                                     --------  --------  --------
+                                     No          1.9128   -1.9128
+                                     Yes        -1.9128    1.9128
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     stocks            No         Yes
+                                     --------  ----------  ----------
+                                     No         3416.4545  -3416.4545
+                                     Yes       -3416.4545   3416.4545
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       0.1581         1           0.6909
+                                    Wilcoxon       0.1057         1           0.7451
+                                    -2Log(LR)      0.3681         1           0.5440
+
+                                    Survival curves of stock vs Job Termination type                                  11
+                                                                                 14:09 Saturday, December 19, 2026
+
+                                                 The LIFETEST Procedure
+
+
+                                                 Stratum 1: stocks = No
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         6        13       28.5       0.2105       0.0764    1.0000         0         0         .
+              5 10         1        10       11.0       0.0909       0.0867    0.7895    0.2105    0.0764         .
+             10 15         0         3        3.5            0            0    0.7177    0.2823    0.0975         .
+             15 20         0         0        2.0            0            0    0.7177    0.2823    0.0975         .
+             20 25         0         1        1.5            0            0    0.7177    0.2823    0.0975         .
+             25 30         0         1        0.5            0            0    0.7177    0.2823    0.0975         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0421    0.0153  0.047059  0.019078
+                                           5 10    0.0144    0.0138  0.019048  0.019026
+                                          10 15    0.0000         0         0         0
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+
+                                                Stratum 2: stocks = Yes
+
+
+                                             Life Table Survival Estimates
+
+                                                                Conditional
+                                        Effective  Conditional  Probability                      Survival    Median
+          Interval    Number    Number     Sample  Probability     Standard                      Standard  Residual
+    [Lower, Upper)    Failed  Censored       Size   of Failure        Error  Survival   Failure     Error  Lifetime
+    --------------  --------  --------  ---------  -----------  -----------  --------  --------  --------  --------
+              0  5         0        10       20.0            0            0    1.0000         0         0         .
+              5 10         0         8       11.0            0            0    1.0000         0         0         .
+             10 15         1         4        5.0       0.2000       0.1789    1.0000         0         0         .
+             15 20         0         0        2.0            0            0    0.8000    0.2000    0.1789         .
+             20 25         0         1        1.5            0            0    0.8000    0.2000    0.1789         .
+             25 30         0         0        1.0            0            0    0.8000    0.2000    0.1789         .
+             30 35         0         0        1.0            0            0    0.8000    0.2000    0.1789         .
+             35 40         0         0        1.0            0            0    0.8000    0.2000    0.1789         .
+             40  .         0         1        0.5            0            0    0.8000    0.2000    0.1789         .
+
+                                                                  Median
+                                                      Interval  Standard
+                                                [Lower, Upper)     Error
+                                                --------------  --------
+                                                          0  5         .
+                                                          5 10         .
+                                                         10 15         .
+                                                         15 20         .
+                                                         20 25         .
+                                                         25 30         .
+                                                         30 35         .
+                                                         35 40         .
+                                                         40  .         .
+
+                                                    Evaluated at the Midpoint of the
+                                                                Interval
+                                                                PDF              Hazard
+                                       Interval            Standard            Standard
+                                 [Lower, Upper)       PDF     Error    Hazard     Error
+                                 --------------  --------  --------  --------  --------
+                                           0  5    0.0000         0         0         0
+                                           5 10    0.0000         0         0         0
+                                          10 15    0.0400    0.0358  0.044444  0.044169
+                                          15 20    0.0000         0         0         0
+                                          20 25    0.0000         0         0         0
+                                          25 30    0.0000         0         0         0
+                                          30 35    0.0000         0         0         0
+                                          35 40    0.0000         0         0         0
+                                          40  .         .         .         .         .
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  stocks       Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  No              35         7        28             80.00
+                                  2  Yes             25         1        24             96.00
+                              Total                  60         8        52             86.67
+
+                                                    Rank Statistics       
+
+                                             stocks    Log-Rank   Wilcoxon
+                                             --------  --------  ---------
+                                             No          2.6024   155.0000
+                                             Yes        -2.6024  -155.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     stocks          No       Yes
+                                     --------  --------  --------
+                                     No          1.8955   -1.8955
+                                     Yes        -1.8955    1.8955
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     stocks            No         Yes
+                                     --------  ----------  ----------
+                                     No         4836.2481  -4836.2481
+                                     Yes       -4836.2481   4836.2481
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       3.5728         1           0.0587
+                                    Wilcoxon       4.9677         1           0.0258
+                                    -2Log(LR)      4.6284         1           0.0314
+
